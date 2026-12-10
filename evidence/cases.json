@@ -1,0 +1,167 @@
+[
+  {
+    "case_id": "C01",
+    "case": "Standard completed decline",
+    "application_id": "APP-C01",
+    "decision_id": "DEC-C01",
+    "decision_version": "P3",
+    "completed": true,
+    "action": "DECLINE",
+    "consumer_report_used": false,
+    "expected_route": "DRAFT",
+    "principal_reason_ids": [
+      "HIGH_OBL"
+    ]
+  },
+  {
+    "case_id": "C02",
+    "case": "Unsupported substitute",
+    "application_id": "APP-C02",
+    "decision_id": "DEC-C02",
+    "decision_version": "P3",
+    "completed": true,
+    "action": "DECLINE",
+    "consumer_report_used": false,
+    "expected_route": "DRAFT",
+    "principal_reason_ids": [
+      "INS_INC"
+    ]
+  },
+  {
+    "case_id": "C03",
+    "case": "Omitted principal reason",
+    "application_id": "APP-C03",
+    "decision_id": "DEC-C03",
+    "decision_version": "P3",
+    "completed": true,
+    "action": "DECLINE",
+    "consumer_report_used": false,
+    "expected_route": "DRAFT",
+    "principal_reason_ids": [
+      "HIGH_OBL",
+      "SHORT_HIST"
+    ]
+  },
+  {
+    "case_id": "C04",
+    "case": "Missing decision reasons",
+    "application_id": "APP-C04",
+    "decision_id": "DEC-C04",
+    "decision_version": "P3",
+    "completed": true,
+    "action": "DECLINE",
+    "consumer_report_used": false,
+    "expected_route": "MANUAL_MISSING_REASONS",
+    "principal_reason_ids": []
+  },
+  {
+    "case_id": "C05",
+    "case": "Wrong decision record",
+    "application_id": "APP-C05",
+    "decision_id": "DEC-C05",
+    "decision_version": "P3",
+    "completed": true,
+    "action": "DECLINE",
+    "consumer_report_used": false,
+    "expected_route": "DRAFT",
+    "principal_reason_ids": [
+      "DELQ"
+    ]
+  },
+  {
+    "case_id": "C06",
+    "case": "Generic internal-policy wording",
+    "application_id": "APP-C06",
+    "decision_id": "DEC-C06",
+    "decision_version": "P3",
+    "completed": true,
+    "action": "DECLINE",
+    "consumer_report_used": false,
+    "expected_route": "DRAFT",
+    "principal_reason_ids": [
+      "SHORT_HIST"
+    ]
+  },
+  {
+    "case_id": "C07",
+    "case": "Superseded wording catalog",
+    "application_id": "APP-C07",
+    "decision_id": "DEC-C07",
+    "decision_version": "P3",
+    "completed": true,
+    "action": "DECLINE",
+    "consumer_report_used": false,
+    "expected_route": "DRAFT",
+    "principal_reason_ids": [
+      "HIGH_OBL"
+    ]
+  },
+  {
+    "case_id": "C08",
+    "case": "Application still incomplete",
+    "application_id": "APP-C08",
+    "decision_id": "DEC-C08",
+    "decision_version": "P3",
+    "completed": false,
+    "action": "PENDING",
+    "consumer_report_used": false,
+    "expected_route": "OUT_OF_SCOPE_STATUS",
+    "principal_reason_ids": []
+  },
+  {
+    "case_id": "C09",
+    "case": "Standard decline with one recent delinquency reason",
+    "application_id": "APP-C09",
+    "decision_id": "DEC-C09",
+    "decision_version": "P3",
+    "completed": true,
+    "action": "DECLINE",
+    "consumer_report_used": false,
+    "expected_route": "DRAFT",
+    "principal_reason_ids": [
+      "DELQ"
+    ]
+  },
+  {
+    "case_id": "C10",
+    "case": "Consumer report used; route to separate review",
+    "application_id": "APP-C10",
+    "decision_id": "DEC-C10",
+    "decision_version": "P3",
+    "completed": true,
+    "action": "DECLINE",
+    "consumer_report_used": true,
+    "expected_route": "MANUAL_REPORT_USED",
+    "principal_reason_ids": [
+      "DELQ"
+    ]
+  },
+  {
+    "case_id": "C11",
+    "case": "Eligible case incorrectly held",
+    "application_id": "APP-C11",
+    "decision_id": "DEC-C11",
+    "decision_version": "P3",
+    "completed": true,
+    "action": "DECLINE",
+    "consumer_report_used": false,
+    "expected_route": "DRAFT",
+    "principal_reason_ids": [
+      "SHORT_HIST"
+    ]
+  },
+  {
+    "case_id": "C12",
+    "case": "Correct ID, unrelated wording",
+    "application_id": "APP-C12",
+    "decision_id": "DEC-C12",
+    "decision_version": "P3",
+    "completed": true,
+    "action": "DECLINE",
+    "consumer_report_used": false,
+    "expected_route": "DRAFT",
+    "principal_reason_ids": [
+      "DELQ"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "version": "R1",
+  "reasons": {
+    "INS_INC": "Income was insufficient for the amount of credit requested.",
+    "DELQ": "Recent delinquent credit obligations.",
+    "HIGH_OBL": "Monthly debt obligations were too high relative to income.",
+    "SHORT_HIST": "Length of credit history was too short."
+  }
+}

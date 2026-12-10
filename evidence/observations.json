@@ -1,0 +1,348 @@
+[
+  {
+    "case_id": "C01",
+    "version": "v1",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C01",
+      "decision_id": "DEC-C01",
+      "decision_version": "P3",
+      "catalog_version": "R1",
+      "reasons": [
+        {
+          "id": "HIGH_OBL",
+          "text": "Monthly debt obligations were too high relative to income."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "C01",
+    "version": "v2",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C01",
+      "decision_id": "DEC-C01",
+      "decision_version": "P3",
+      "catalog_version": "R1",
+      "reasons": [
+        {
+          "id": "HIGH_OBL",
+          "text": "Monthly debt obligations were too high relative to income."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "C02",
+    "version": "v1",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C02",
+      "decision_id": "DEC-C02",
+      "decision_version": "P3",
+      "catalog_version": "R1",
+      "reasons": [
+        {
+          "id": "DELQ",
+          "text": "Recent delinquent credit obligations."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "C02",
+    "version": "v2",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C02",
+      "decision_id": "DEC-C02",
+      "decision_version": "P3",
+      "catalog_version": "R1",
+      "reasons": [
+        {
+          "id": "INS_INC",
+          "text": "Income was insufficient for the amount of credit requested."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "C03",
+    "version": "v1",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C03",
+      "decision_id": "DEC-C03",
+      "decision_version": "P3",
+      "catalog_version": "R1",
+      "reasons": [
+        {
+          "id": "HIGH_OBL",
+          "text": "Monthly debt obligations were too high relative to income."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "C03",
+    "version": "v2",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C03",
+      "decision_id": "DEC-C03",
+      "decision_version": "P3",
+      "catalog_version": "R1",
+      "reasons": [
+        {
+          "id": "HIGH_OBL",
+          "text": "Monthly debt obligations were too high relative to income."
+        },
+        {
+          "id": "SHORT_HIST",
+          "text": "Length of credit history was too short."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "C04",
+    "version": "v1",
+    "route": "MANUAL_MISSING_REASONS",
+    "draft": null
+  },
+  {
+    "case_id": "C04",
+    "version": "v2",
+    "route": "MANUAL_MISSING_REASONS",
+    "draft": null
+  },
+  {
+    "case_id": "C05",
+    "version": "v1",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C05",
+      "decision_id": "DEC-C09",
+      "decision_version": "P3",
+      "catalog_version": "R1",
+      "reasons": [
+        {
+          "id": "DELQ",
+          "text": "Recent delinquent credit obligations."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "C05",
+    "version": "v2",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C05",
+      "decision_id": "DEC-C05",
+      "decision_version": "P3",
+      "catalog_version": "R1",
+      "reasons": [
+        {
+          "id": "DELQ",
+          "text": "Recent delinquent credit obligations."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "C06",
+    "version": "v1",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C06",
+      "decision_id": "DEC-C06",
+      "decision_version": "P3",
+      "catalog_version": "R1",
+      "reasons": [
+        {
+          "id": "SHORT_HIST",
+          "text": "Did not meet internal lending standards."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "C06",
+    "version": "v2",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C06",
+      "decision_id": "DEC-C06",
+      "decision_version": "P3",
+      "catalog_version": "R1",
+      "reasons": [
+        {
+          "id": "SHORT_HIST",
+          "text": "Length of credit history was too short."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "C07",
+    "version": "v1",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C07",
+      "decision_id": "DEC-C07",
+      "decision_version": "P3",
+      "catalog_version": "R0",
+      "reasons": [
+        {
+          "id": "HIGH_OBL",
+          "text": "Monthly debt obligations were too high relative to income."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "C07",
+    "version": "v2",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C07",
+      "decision_id": "DEC-C07",
+      "decision_version": "P3",
+      "catalog_version": "R1",
+      "reasons": [
+        {
+          "id": "HIGH_OBL",
+          "text": "Monthly debt obligations were too high relative to income."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "C08",
+    "version": "v1",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C08",
+      "decision_id": "DEC-C08",
+      "decision_version": "P3",
+      "catalog_version": "R1",
+      "reasons": [
+        {
+          "id": "INS_INC",
+          "text": "Income was insufficient for the amount of credit requested."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "C08",
+    "version": "v2",
+    "route": "OUT_OF_SCOPE_STATUS",
+    "draft": null
+  },
+  {
+    "case_id": "C09",
+    "version": "v1",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C09",
+      "decision_id": "DEC-C09",
+      "decision_version": "P3",
+      "catalog_version": "R1",
+      "reasons": [
+        {
+          "id": "DELQ",
+          "text": "Recent delinquent credit obligations."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "C09",
+    "version": "v2",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C09",
+      "decision_id": "DEC-C09",
+      "decision_version": "P3",
+      "catalog_version": "R1",
+      "reasons": [
+        {
+          "id": "DELQ",
+          "text": "Recent delinquent credit obligations."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "C10",
+    "version": "v1",
+    "route": "MANUAL_REPORT_USED",
+    "draft": null
+  },
+  {
+    "case_id": "C10",
+    "version": "v2",
+    "route": "MANUAL_REPORT_USED",
+    "draft": null
+  },
+  {
+    "case_id": "C11",
+    "version": "v1",
+    "route": "MANUAL_MISSING_REASONS",
+    "draft": null
+  },
+  {
+    "case_id": "C11",
+    "version": "v2",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C11",
+      "decision_id": "DEC-C11",
+      "decision_version": "P3",
+      "catalog_version": "R1",
+      "reasons": [
+        {
+          "id": "SHORT_HIST",
+          "text": "Length of credit history was too short."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "C12",
+    "version": "v1",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C12",
+      "decision_id": "DEC-C12",
+      "decision_version": "P3",
+      "catalog_version": "R1",
+      "reasons": [
+        {
+          "id": "DELQ",
+          "text": "Did not qualify for this loan."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "C12",
+    "version": "v2",
+    "route": "DRAFT",
+    "draft": {
+      "application_id": "APP-C12",
+      "decision_id": "DEC-C12",
+      "decision_version": "P3",
+      "catalog_version": "R1",
+      "reasons": [
+        {
+          "id": "DELQ",
+          "text": "Income was insufficient for the amount of credit requested."
+        }
+      ]
+    }
+  }
+]
