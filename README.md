@@ -28,6 +28,5 @@ I didnâ€™t run a live AI model or send any notices. The goal was to show how Iâ€
 4. [Operating policy and source crosswalk](governance/03-policy-and-sources.md)
 5. [Reviewer workflow and exam evidence](governance/04-review-and-monitoring.md)
 6. [Test cases, draft examples, and scored results](evidence/README.md)
-7. [GitHub and LinkedIn publishing checklist](PUBLISH.md)
 
 All lender and applicant records are fictional. No real consumer information, client records, proprietary templates, or AI service outputs were used. The scope is the drafting and oversight workflow, not the underlying underwriting model or a complete legal review.
