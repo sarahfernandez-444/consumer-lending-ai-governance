@@ -15,7 +15,11 @@ The proposed redesign limits the AI to retrieving approved wording by reason ID.
 | Unsafe drafts released to reviewer queue by the simulated workflow | 7 | 1 |
 | Eligible case unnecessarily blocked | 1 | 0 |
 
-No notice was actually sent or modeled as sent. These are authored regression examples, not measured model performance, a population estimate, or a legal compliance finding.
+## What I tested and why
+
+I used 12 fictional loan files and drafts with known errors to test the checks I’d use in a compliance review. For example, one draft had the correct reason code but showed the borrower a different reason. That’s why I’d check the actual wording on the notice, not just the code.
+
+I didn’t run a live AI model or send any notices. The goal was to show how I’d decide whether the workflow was ready to launch. Before signing off in a real rollout, I’d test the actual tool and verify that flagged cases reach the manual queue and notices go out on time. These are authored regression examples, not measured model performance, a population estimate, or a legal compliance finding.
 
 ## Where to start
 1. [Release decision and retest criteria](governance/05-incident-and-release.md)
